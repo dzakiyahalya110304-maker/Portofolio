@@ -1,0 +1,8 @@
+{
+  "name": "Portofolio Dzakiyah Alya Huwaida",
+  "description": "Portofolio interaktif Dzakiyah Alya Huwaida yang dapat diedit langsung, dilengkapi fitur unggah dan kelola foto proyek, pengalaman, dan profil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
